@@ -140,3 +140,7 @@ This repository has no shared dev branch. Long-lived branches: `main` (productio
 <!-- roost:guide:start -->
 Read [docs/roost/sandbox-and-production.md](docs/roost/sandbox-and-production.md) before working on this app.
 <!-- roost:guide:end -->
+
+## Maintenance
+
+Read [purpose](docs/idea.md), [decisions](docs/decisions.md) and [customer checks](KEEP.md). The current deployment uses Gitea and Roost through `ops.yaml`. The earlier personal preview branch instructions describe the pre-migration setup. Keep unreleased work on `dev` isolated.
