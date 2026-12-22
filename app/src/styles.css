@@ -1,8 +1,8 @@
-@font-face{font-family:Jost;src:url('/fonts/jost-0.ttf') format('truetype');font-weight:300;font-display:swap}
-@font-face{font-family:Jost;src:url('/fonts/jost-1.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:Jost;src:url('/fonts/jost-2.ttf') format('truetype');font-weight:500;font-display:swap}
-@font-face{font-family:'EB Garamond';src:url('/fonts/ebgaramond-0.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:'EB Garamond';src:url('/fonts/ebgaramond-1.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:Jost;src:url('/src/fonts/jost-0.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:Jost;src:url('/src/fonts/jost-1.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Jost;src:url('/src/fonts/jost-2.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url('/src/fonts/ebgaramond-0.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url('/src/fonts/ebgaramond-1.woff2') format('woff2');font-weight:500;font-display:swap}
 :root{--paper:#f9f8f4;--ink:#692d38;--body:#503d3d;--rule:#d7c9c7;--wash:#eeeae2;--sans:Jost,Arial,sans-serif;--serif:'EB Garamond',Georgia,serif;--header:80px;--gutter:clamp(28px,5vw,76px);color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 24px)}
 body{margin:0;background:var(--paper);color:var(--body);font:400 19px/1.55 var(--serif);-webkit-font-smoothing:antialiased}body:has(dialog[open]){overflow:hidden}

@@ -98,3 +98,7 @@ No ad-hoc server cleanup is included in this task. The obsolete bootstrap image/
 was retired after managed recovery verification; bootstrap files are recoverable
 in server Trash. The relative `.env` symlink targets current `release.env`.
 Managed current/previous recovery images follow the existing retention policy.
+
+## December 22, 2026 font delivery
+
+Vite now fingerprints WOFF2 files in `app/src/fonts` and the preload URLs. Licenses remain in `app/public/fonts`. Latin, accented text, punctuation and all characters used on the pages were retained. Source Code Pro, where used, retains its full character set. Every built page matched the prior first viewport at 390 and 1440 CSS pixels in Chromium once fonts and images settled.
