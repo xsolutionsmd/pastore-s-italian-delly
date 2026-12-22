@@ -102,3 +102,7 @@ Managed current/previous recovery images follow the existing retention policy.
 ## December 22, 2026 font delivery
 
 Vite now fingerprints WOFF2 files in `app/src/fonts` and the preload URLs. Licenses remain in `app/public/fonts`. Latin, accented text, punctuation and all characters used on the pages were retained. Source Code Pro, where used, retains its full character set. Every built page matched the prior first viewport at 390 and 1440 CSS pixels in Chromium once fonts and images settled.
+
+## December 22, 2026 hosting
+
+The Roost preview is https://pastores-sandbox.xsolutionsmd.com. The dev branch stays in Git with its separate work. The hosting change is limited to disabling its runtime in `ops.yaml`. Check both sites after release.

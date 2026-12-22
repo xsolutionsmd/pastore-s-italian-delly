@@ -20,25 +20,9 @@ verified, what is next) and any KB file whose facts changed, in the same commit 
 the work. If the XSolutions skills are installed, `xs_company.py handoff` also
 refreshes the generated status block.
 
-## Branches and environments
-
-| Branch | Environment | URL |
-|---|---|---|
-| `main` | production | https://pastores.xsolutionsmd.com |
-| `derek-dev` | derek-dev | https://d-pastores.xsolutionsmd.com |
-| `abdul-dev` | abdul-dev | https://a-pastores.xsolutionsmd.com |
-
-- There is no shared `dev` branch. Derek works on `derek-dev`; Abdul works on
-  `abdul-dev`. Pushing to your branch deploys **only** your preview.
-- Production changes go through a reviewed PR from a preview branch into `main`;
-  merging deploys production automatically. Merging into `main` needs release
-  authorization from Derek or Abdul for that change.
-- After a production release, sync the authorized preview branches while preserving
-  documented branch-only differences. Never merge the final Derek-only menu-photo
-  variation into main or Abdul. Its deliberate product difference has its own scoped
-  update/review record, not a false source-parity claim.
-- Do not push to the other person's branch without asking them. The one exception is
-  the initial pipeline run, which syncs all three branches.
+## Hosting
+Read [purpose](docs/idea.md), [decisions](docs/decisions.md), [checks](KEEP.md) and the Roost guide. Use Gitea and Roost. Production is https://pastores.xsolutionsmd.com and the preview is https://pastores-sandbox.xsolutionsmd.com.
+Keep the dev branch and unpublished variations separate. Merging a reviewed PR to main requires release authorization from Derek or Abdul for that change. Never push to another person’s branch without their permission. Never merge the Derek-only menu photos into main or Abdul’s branch. The old personal preview instructions below are historical.
 
 ## Rules for this repository
 
@@ -132,10 +116,6 @@ The repository's reference-design skill and `docs/DESIGN_WORKFLOW.md` provide th
 local implementation route; preserve task-specific role restrictions and existing
 branch, endpoint and release boundaries. Keep separate pages where requested,
 no decorative numbering, and the already confirmed business-asset authorization.
-
-## Branch contract
-
-This repository has no shared dev branch. Long-lived branches: `main` (production) and `derek-dev`, `abdul-dev` (personal preview environments). Wherever this guide says dev, use your own preview branch; promote with a reviewed PR from it into main, then merge main back into each preview branch.
 
 <!-- roost:guide:start -->
 Read [docs/roost/sandbox-and-production.md](docs/roost/sandbox-and-production.md) before working on this app.
