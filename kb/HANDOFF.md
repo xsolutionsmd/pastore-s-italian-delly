@@ -106,3 +106,7 @@ Vite now fingerprints WOFF2 files in `app/src/fonts` and the preload URLs. Licen
 ## December 22, 2026 hosting
 
 The Roost preview is https://pastores-sandbox.xsolutionsmd.com. The dev branch stays in Git with its separate work. The hosting change is limited to disabling its runtime in `ops.yaml`. Check both sites after release.
+
+## December 22, 2026 runtime revision
+
+The final image now passes its build revision to the existing entrypoint. Roost still supplies GIT_SHA first. Verify the exact commit at /version.json in the container check and again on the live site. Site content and preview settings are unchanged.
